@@ -93,7 +93,7 @@ public class ManageBooks {
     }
     public void view_book(int book_ref) throws SQLException{
         try(Connection con=DBconnection.getconnection()){
-            String query="select * from books where book_no=?";
+            String query="select * from book where book_no=?";
             PreparedStatement pst=con.prepareStatement(query);
             pst.setInt(1,book_ref);
             ResultSet res=pst.executeQuery();
